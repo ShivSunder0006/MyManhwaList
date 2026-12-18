@@ -1,0 +1,43 @@
+export const COVER_IMAGES: Record<string, string> = {
+  'absolute-regression':
+    'https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx180891-ZBbyOWSYI41R.jpg',
+  'myst-might-mayhem':
+    'https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx175946-2JKP3rRr3LMa.jpg',
+  'spy-life-demonic-sect':
+    'https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx196407-Tc68DlWL1RLF.jpg',
+  'reincarnated-murim-lord':
+    'https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx176790-wFcKs9kndrTV.jpg',
+  'chronicles-heavenly-demon':
+    'https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx107518-mIYnC1TQIe4P.png',
+  'chronicles-doomed-prodigy':
+    'https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx183376-Cw3VnZAItw2a.jpg',
+  'like-a-chilling-flame':
+    'https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx194966-zkGLCxgli2E8.png',
+  'reincarnated-unruly-heir':
+    'https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx138397-j8vSu7sWGBjF.jpg',
+  'legend-northern-blade':
+    'https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx119521-qYqxFvn0NnXo.png',
+  'peerless-dad':
+    'https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx104271-x6qshziGKhGc.png',
+  'administrator-kang-jin-lee':
+    'https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx146036-t8l8fRiFxJ0m.png',
+  'escort-warrior':
+    'https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx138569-Xz3c9F6aHoz6.jpg',
+  gosu: 'https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b86640-CkvGMkcKAoa3.png',
+  'wild-west-murim':
+    'https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx155877-PUc5p4lKSZsS.png',
+  'death-god':
+    'https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx37647-XTaRKcGM2cXs.jpg',
+  'the-black-serpent':
+    'https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx179658-7IDbz8ggvPmn.png',
+  'way-to-heaven':
+    'https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx138975-RXegjmGipjf1.jpg',
+  'murim-rpg-simulation':
+    'https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx141076-QqiuAFLz3S6T.jpg',
+  'the-breaker':
+    'https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx91629-ktt9L1cDWqEZ.jpg',
+  'doctors-rebirth':
+    'https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b129579-4CjDJYnWI8el.jpg',
+  'blades-of-the-guardians':
+    'https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx102796-wa9ZYchL991E.jpg'
+};
