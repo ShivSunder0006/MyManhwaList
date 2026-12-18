@@ -1,0 +1,141 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cinzel", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --bg-canvas: #0B0C10;
+  --bg-card: #13151C;
+  --bg-elevated: #1A1D26;
+  --bg-input: #0B0C10;
+  --text-primary: #EDE6D6;
+  --text-secondary: #A8A090;
+  --accent-gold: #F2CA50;
+  --accent-gold-border: rgba(212, 175, 55, 0.22);
+  --accent-vermilion: #E86B64;
+  --accent-jade: #5EC2A2;
+}
+
+html.light {
+  --bg-canvas: #F5EFE4;
+  --bg-card: #FCF9F2;
+  --bg-elevated: #EFE7D6;
+  --bg-input: #F5EFE4;
+  --text-primary: #1E1B18;
+  --text-secondary: #5C5346;
+  --accent-gold: #9A7212;
+  --accent-gold-border: rgba(154, 114, 18, 0.26);
+  --accent-vermilion: #B52B24;
+  --accent-jade: #236B54;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    transition: background-color 0.25s ease, color 0.25s ease;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -10%, rgba(212, 175, 55, 0.08), transparent),
+      radial-gradient(ellipse 60% 40% at 85% 15%, rgba(200, 62, 55, 0.05), transparent);
+  }
+}
+
+/* Light-mode overrides for hardcoded dark hexes so every component adapts seamlessly */
+html.light .bg-\[\#0B0C10\],
+html.light .bg-\[\#0B0C10\]\/90,
+html.light .bg-\[\#0B0C10\]\/85,
+html.light .bg-\[\#0B0C10\]\/80,
+html.light .bg-\[\#0B0C10\]\/70,
+html.light .bg-\[\#0B0C10\]\/60 {
+  background-color: var(--bg-canvas) !important;
+}
+
+html.light .bg-\[\#13151C\],
+html.light .bg-\[\#13151C\]\/80,
+html.light .bg-\[\#13151C\]\/70,
+html.light .bg-\[\#13151C\]\/60,
+html.light .bg-\[\#1A1D26\] {
+  background-color: var(--bg-card) !important;
+}
+
+html.light .text-\[\#EDE6D6\],
+html.light .text-\[\#EDE6D6\]\/90,
+html.light .text-\[\#EDE6D6\]\/85,
+html.light .text-\[\#EDE6D6\]\/80 {
+  color: var(--text-primary) !important;
+}
+
+html.light .text-\[\#A8A090\] {
+  color: var(--text-secondary) !important;
+}
+
+html.light .text-\[\#F2CA50\],
+html.light .text-\[\#D4AF37\] {
+  color: var(--accent-gold) !important;
+}
+
+html.light .text-\[\#E86B64\],
+html.light .text-\[\#FFB4AB\] {
+  color: var(--accent-vermilion) !important;
+}
+
+html.light .text-\[\#5EC2A2\] {
+  color: var(--accent-jade) !important;
+}
+
+.ink-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--accent-gold-border);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease, background-color 0.25s ease;
+}
+
+.ink-card:hover {
+  border-color: rgba(212, 175, 55, 0.55);
+  transform: translateY(-2px);
+  box-shadow: inset 0 1px 0 0 rgba(212, 175, 55, 0.15), 0 12px 28px -12px rgba(0, 0, 0, 0.35);
+}
+
+.ink-card:active {
+  transform: translateY(0px) scale(0.995);
+}
+
+.seal-stamp-vermilion {
+  color: var(--accent-vermilion);
+  border: 1px solid rgba(200, 62, 55, 0.55);
+  background-color: rgba(200, 62, 55, 0.12);
+}
+
+.seal-stamp-jade {
+  color: var(--accent-jade);
+  border: 1px solid rgba(63, 138, 114, 0.55);
+  background-color: rgba(63, 138, 114, 0.12);
+}
+
+.seal-stamp-gold {
+  color: var(--accent-gold);
+  border: 1px solid rgba(212, 175, 55, 0.5);
+  background-color: rgba(212, 175, 55, 0.12);
+}
+
+.hairline-divider {
+  border-top: 1px solid var(--accent-gold-border);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-canvas);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 55, 0.25);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 55, 0.45);
+}
